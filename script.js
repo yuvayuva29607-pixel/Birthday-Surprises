@@ -579,7 +579,7 @@ namma friends nyabagam varuvaanga.
 Appadi enakku nyabagam varra special person nee❣
 
 Yen life la sila peru vandhuttu ponadhukku aprm
-yarkudaium enimale close agavee nenachaa ana ep paaru
+yarkudaium enimale close agavee kudathunu nenachaa ana epa paaru
 onna kanna mudittu namburaa. Yen life la oru bestuuuuu
 part aah nee erukka.
 
