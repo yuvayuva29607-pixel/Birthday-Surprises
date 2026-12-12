@@ -56,8 +56,13 @@ function start() {
   document.body.classList.remove("letter-mode", "gift-video-mode");
 
   video.pause();
-  video.currentTime = 0;
   video.muted = true;
+
+  try {
+    video.currentTime = 0;
+  } catch (error) {
+    console.log("Video reset:", error);
+  }
 
   questionIndex = 0;
   answers = [];
@@ -88,7 +93,7 @@ function start() {
         <button onclick="pressNumber('9')">9</button>
 
         <span></span>
-        <button onclick="pressNumber('0')">10</button>
+        <button onclick="pressNumber('0')">0</button>
         <span></span>
       </div>
 
@@ -124,10 +129,10 @@ function checkPassword() {
     enteredPassword = "";
     showWelcome();
   } else {
+    clearPassword();
+
     document.getElementById("passwordMessage").textContent =
       "Wrong password! Try again 💙";
-
-    clearPassword();
   }
 }
 
@@ -159,16 +164,14 @@ function showWelcome() {
   `;
 }
 
-/* NEW CAKE */
+/* CAKE */
 
 function showCake() {
   heading.textContent = "A Special Cake for You, Moni! 💙";
 
   content.innerHTML = `
     <div class="cake-area">
-
       <div class="cake">
-
         <div class="cake-bottom"></div>
         <div class="cake-middle"></div>
         <div class="cake-top"></div>
@@ -180,7 +183,6 @@ function showCake() {
         <div class="candle">
           <div class="flame" id="flame"></div>
         </div>
-
       </div>
     </div>
 
@@ -204,7 +206,6 @@ function blowCandle() {
   flame.classList.add("off");
 
   message.textContent = "Yay! Happy Birthday Moni! 💙🎂";
-
   button.textContent = "Continue 💙";
 
   button.onclick = function () {
@@ -330,6 +331,22 @@ function showQuestionPhoto() {
       nextQuestionPhoto();
     }
   }, { passive: true });
+
+  /* LAPTOP MOUSE SWIPE */
+
+  let mouseStartX = 0;
+
+  screen.addEventListener("mousedown", function (event) {
+    mouseStartX = event.clientX;
+  });
+
+  screen.addEventListener("mouseup", function (event) {
+    const diffX = mouseStartX - event.clientX;
+
+    if (diffX > 50) {
+      nextQuestionPhoto();
+    }
+  });
 }
 
 function nextQuestionPhoto() {
@@ -388,8 +405,13 @@ function showGift() {
   document.body.classList.remove("letter-mode", "gift-video-mode");
 
   video.pause();
-  video.currentTime = 0;
   video.muted = true;
+
+  try {
+    video.currentTime = 0;
+  } catch (error) {
+    console.log("Video reset:", error);
+  }
 
   heading.textContent = "";
 
@@ -427,9 +449,14 @@ function openGiftVideo() {
   `;
 
   video.pause();
-  video.currentTime = 0;
   video.loop = false;
   video.muted = false;
+
+  try {
+    video.currentTime = 0;
+  } catch (error) {
+    console.log("Video position reset:", error);
+  }
 
   const playPromise = video.play();
 
@@ -468,14 +495,13 @@ function enableGiftSound() {
 
 video.addEventListener("ended", function () {
   video.pause();
-  video.currentTime = video.duration || video.currentTime;
 
   document.body.classList.remove("gift-video-mode");
 
   showEnvelopePage();
 });
 
-/* ONE MORE SURPRISE PAGE */
+/* ENVELOPE PAGE */
 
 function showEnvelopePage() {
   heading.textContent = "";
@@ -724,6 +750,4 @@ function showLastPage() {
 
 /* START WEBSITE */
 
-window.onload=function(){
-  start();
-};
+start();
