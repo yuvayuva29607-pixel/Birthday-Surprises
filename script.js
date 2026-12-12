@@ -419,7 +419,7 @@ function showGift() {
     <div class="gift-screen">
 
       <p class="gift-instruction">
-        Idha vachikko 💙
+        Indha vachikko 💙💋
       </p>
 
       <div class="gift" onclick="openGiftVideo()">
