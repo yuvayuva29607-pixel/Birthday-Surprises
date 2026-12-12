@@ -733,7 +733,7 @@ function showLastPage() {
     <div class="last-page">
 
       <div class="last-title">
-        YOU ARE MY 11:11
+        YOU ARE MY 
       </div>
 
       <div class="last-time">

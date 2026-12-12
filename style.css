@@ -11,7 +11,6 @@ body {
 	overflow-x: hidden;
 }
 
-/* HIDE VIDEO ON ALL NORMAL PAGES */
 #bgVideo {
 	display: none;
 }
@@ -458,11 +457,23 @@ body.gift-video-mode .video-overlay {
 	animation: float 2s ease-in-out infinite;
 }
 
-/* LETTER */
+/* LETTER - FULL SCREEN PAPER */
 
 body.letter-mode {
 	background: #a9784e;
 	overflow-x: hidden;
+}
+
+body.letter-mode #page {
+	width: 100%;
+	padding: 0;
+	margin: 0;
+	display: block;
+}
+
+body.letter-mode #content {
+	width: 100%;
+	display: block;
 }
 
 body.letter-mode #bgVideo {
@@ -471,9 +482,10 @@ body.letter-mode #bgVideo {
 
 .letter-screen {
 	width: 100%;
-	max-width: 750px;
+	max-width: 100%;
 	min-height: 100vh;
-	padding: 25px 16px;
+	padding: 0;
+	margin: 0;
 	text-align: center;
 	position: relative;
 	z-index: 3;
@@ -482,16 +494,14 @@ body.letter-mode #bgVideo {
 
 .letter-paper {
 	width: 100%;
-	min-height: 95vh;
-	padding: 35px 23px;
+	min-height: 100vh;
+	padding: 35px 25px;
 	background:
 		radial-gradient(ellipse at top left, #fff4d9, transparent 55%),
 		radial-gradient(ellipse at bottom right, #d5ad7b, transparent 55%),
 		linear-gradient(135deg, #f6e4bd, #e8c99b, #f7e8c8);
-	border: 9px solid #b68a5c;
-	box-shadow:
-		inset 0 0 25px #8d603b88,
-		0 10px 30px #44271066;
+	border: 7px solid #b68a5c;
+	box-shadow: inset 0 0 25px #8d603b88;
 	position: relative;
 }
 
@@ -565,6 +575,8 @@ body.letter-mode #bgVideo {
 		0 5px 18px #164b80;
 	margin: 5px 0 25px;
 }
+
+/* MOBILE */
 
 @media (max-width: 480px) {
 	#heading {
