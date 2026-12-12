@@ -148,7 +148,7 @@ function showWelcome() {
 
       <h1>Happy Birthday My Dear💙</h1>
 
-      <p>You're one of the most special people in my life!</p>
+      <p>You're one of the most special person in my life!</p>
 
       <img
         src="welcome-teddy.png"
@@ -557,7 +557,7 @@ oru azhagaana gift😍
 
 Sila per namma life-la just oru part-aa mattum erukkama
 Avanga namma life-oda oru azhagaana memory-aa maariduvaanga.
-Enakku nee appadithaan.
+Enakku nee appadithaan♾
 
 Namma friendship start aagi four years agapodhu
 Indha four years-la evlo memories,
@@ -595,9 +595,9 @@ apdinu nenachittu vittuduvaa.
 Chinna vayasula erudhu pragadeesh thavara constant aah
 yaa life la yarum frd aa erundhadhe ella. Naanaa yellartaium
 poi pesuva ana yarukkumee yenna pudikkadhu ozhunga pesamattanga.
-yennaku evlo value kuduthu best friend aa vachi erukkuradhu needhaan🥰
+yennaku evlo value kuduthu close friend aa vachi erukkuradhu needhaan🥰
 
-Real friendship naahh yennane yenakku epa dhan theriudhuu😊
+Friendship naahh yennane yenakku epa dhan theriudhuu😊
 
 Naa idhu varaikkum oo kuda sandai pottutu pesamaa erundhadhu
 ella oru vela future la apdi nadandhlum nee yenn vittutu poidadhaa..
@@ -620,7 +620,7 @@ varuvanga yenna marandhuvanu ana apdiyee opposite aahh
 nee hosel ponadhum dhan namba romba close anom..
 
 yepdiooo oo frd kku dhan thanks sollanum namba pesa arambichadhukku
-reason adhudhan naa oo kuda evlo close anadhukku um reason adhudhan
+reason adhudhan naa oo kuda evlo close anadhukku um reason adhudhan.
 
 Naa yen life la yaa family kku aprm yenakku romba mukkiyam
 nu nenaikkura person nee..
@@ -630,8 +630,8 @@ erukkurappa dhan thonum life la ivlo jolly yya kuda erukkamlam polaanuu😁
 
 Naan solla ninaikkira vishayam onnu dhaan...
 
-nee yar kuda vena pesu adha pathi yenakku kavalai ella
-ana yar un life la vandhalum yenna mattum vittutu poidadhaa plsssss
+Onakku yeppdi yenakku theriyala ana yenakku onna rommba romba 
+pudikkum. Yedhachum sandai vandhalum yenta pesama mattum erukadha.
 yenakku unna vitta yaaru monisha erukka😥
 
 Aprm,
@@ -639,7 +639,7 @@ En life-la vandhadhukku thanks.
 Enna purinjukittadhukkum,
 ennoda happiness-la part-aa irundhadhukkum,
 indha four years memories ellathukkum thanks💕
-Aprm naa oru introvet pro max ngur reason aalla
+Aprm naa oru introvet pro max ngura reason aalla
 neraiyaa yedathula yenakku mouth aa erundhu erukka
 adhukku oru periyaa thanks😁
 
@@ -663,6 +663,12 @@ Namma friendship ippadiye azhaga continue aaganum.
 Un life full-aa happiness, success,
 love from family and beautiful memories
 niraiya irukkanum💞
+
+Distance may keep us apart, but you'll always have a special
+place in my heart💖
+
+Therinjo theriyamaloo yedhacum onnnaa hurt panni erundhaa
+i'm very very sorry😢
 
 Your are the best soul ever💞
 
