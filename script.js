@@ -10,8 +10,8 @@ const SCRIPT_URL =
 
 const questions = [
   "Yenna pathi nee yenna nenaikkura, Un life la enakku evlo mukkiyamaana idam kuduthu erukka? ❤️",
-  "Yennaikkachum yennala dhaa 2 years back oo life erundha oru nalla friendship la onna vittu poiduchinu nenachi erukkiya😥",
-  "Namma four years friendship-la unakku en kooda erundha romba special-aa theriyura vishayam or memmoru enna? 🥰",
+  "Yennaikkachum yennala dhaa 2 years back oo life erundha oru nalla friendship onna vittu poiduchinu nenachi erukkiya😥",
+  "Namma four years friendship-la unakku en kooda erundha romba special-aa theriyura vishayam or memmory enna? 🥰",
   "Naa pannuradhu yedhachum onakku pudikkama erundhu erukka? 💙",
   "Enkitta nee solla ninaikkura oru vishayam enna? 💌"
 ];
@@ -612,8 +612,7 @@ yar purinjikittallum ellanalum adha pathi kavalai padadhaa
 onga mummy purinjippanga nee explain pannamaaleee😘
 
 Onakke therium naa yartaium pesa matta yennakku neraiyaa
-frds lam ellanu ana adha nenachii lam naa feel pannadheee
-ella reason nee😍
+frds lam ellanu ana adha nenachii lam naa feel pannadheee ella adhukku reason nee😍
 
 Naa nenachii erukka nee hostel ponadhum yeppadium new frds
 varuvanga yenna marandhuvanu ana apdiyee opposite aahh
@@ -630,7 +629,7 @@ erukkurappa dhan thonum life la ivlo jolly yya kuda erukkamlam polaanuu😁
 
 Naan solla ninaikkira vishayam onnu dhaan...
 
-Onakku yeppdi yenakku theriyala ana yenakku onna rommba romba 
+Onakku yeppdi nu yenakku theriyala ana yenakku onna rommba romba 
 pudikkum. Yedhachum sandai vandhalum yenta pesama mattum erukadha.
 yenakku unna vitta yaaru monisha erukka😥
 
@@ -653,16 +652,16 @@ Indha birthday-la naan kekkura wish...
 Nee yeppvumeee happy yaa erukkanu monishaa💗
 unnoda dream yelam sekkarama nadakkanum.
 
-Oo kuda yaaru erundhalum ellanalum naaa yeppavumee
-eruppa monishaa💘
+Oo kuda yaaru erundhalum ellanalum 
+naaa yeppavumee eruppa monishaa💘
 
 Oruvelai yaa life vera frds vndhalum oo yedatha replace
 panna mudiyaadhuuu😥
 
 Namma friendship ippadiye azhaga continue aaganum.
 Un life full-aa happiness, success,
-love from family and beautiful memories
-niraiya irukkanum💞
+love from family and beautiful 
+memories niraiya irukkanum💞
 
 Distance may keep us apart, but you'll always have a special
 place in my heart💖
