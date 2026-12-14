@@ -637,10 +637,15 @@ Aprm,
 En life-la vandhadhukku thanks.
 Enna purinjukittadhukkum,
 ennoda happiness-la part-aa irundhadhukkum,
-indha four years memories ellathukkum thanks💕
+indha four years memories ellathukum oru periya thanks💓
 Aprm naa oru introvet pro max ngura reason aalla
 neraiyaa yedathula yenakku mouth aa erundhu erukka
-adhukku oru periyaa thanks😁
+adhukku oru periyaa thanks😁 
+
+Aprm namba velila pogumbothu road cross pannurappa yaa kaiyyya pudichippala apalam yenakku yeppadi erukkum theriuma.💋
+epdilam oru frd kku priority aa erukkanum nu yevlo aasai pattu erukka theriuma..
+
+Aprm yennaikkumee naa mattum dhan onakku mukkiayama erukkanum first priority aa erukkanum nenachadhee ella oo life la naanu mukkiyamana person aa erukkanum nu nenachi erukka💕
 
 Nee enakku evlo special nu
 words-la explain panna mudiyadhu.
